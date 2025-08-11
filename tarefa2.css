@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(114, 114, 204);
+    margin: 20px;
+}
+
+ol {
+    margin-top: 20px;
+    text-align: center;
+    list-style-position: inside;
+
+}
+
+
+.riscado {
+    text-decoration: line-through;
+}
+
+
+h1, h2 {
+    text-align: center;
+}
+
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+    text-align: center;
+}
